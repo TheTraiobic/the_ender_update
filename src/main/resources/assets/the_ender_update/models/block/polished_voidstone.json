@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/polished_voidstone",
+    "up": "the_ender_update:block/polished_voidstone",
+    "north": "the_ender_update:block/polished_voidstone",
+    "east": "the_ender_update:block/polished_voidstone",
+    "south": "the_ender_update:block/polished_voidstone",
+    "west": "the_ender_update:block/polished_voidstone",
+    "particle": "the_ender_update:block/polished_voidstone"
+  },
+  "render_type": "solid"
+}

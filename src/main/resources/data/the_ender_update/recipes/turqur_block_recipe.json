@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "the_ender_update:popped_hilem_fruit"
+    },
+    {
+      "item": "the_ender_update:popped_hilem_fruit"
+    },
+    {
+      "item": "the_ender_update:popped_hilem_fruit"
+    },
+    {
+      "item": "the_ender_update:popped_hilem_fruit"
+    }
+  ],
+  "result": {
+    "item": "the_ender_update:turqur_block",
+    "count": 1
+  }
+}

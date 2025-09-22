@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "the_ender_update:puce_wood"
+    }
+  ],
+  "result": {
+    "item": "the_ender_update:puce_planks",
+    "count": 4
+  }
+}

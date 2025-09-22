@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/green_rock_tiles",
+    "up": "the_ender_update:block/green_rock_tiles",
+    "north": "the_ender_update:block/green_rock_tiles",
+    "east": "the_ender_update:block/green_rock_tiles",
+    "south": "the_ender_update:block/green_rock_tiles",
+    "west": "the_ender_update:block/green_rock_tiles",
+    "particle": "the_ender_update:block/green_rock_tiles"
+  },
+  "render_type": "solid"
+}

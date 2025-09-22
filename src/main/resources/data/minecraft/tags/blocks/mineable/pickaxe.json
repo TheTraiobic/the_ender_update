@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "the_ender_update:greenstone_tiles",
+    "the_ender_update:voidstone",
+    "the_ender_update:polished_voidstone_button",
+    "the_ender_update:polished_voidstone_brick_slab",
+    "the_ender_update:polished_voidstone_wall",
+    "the_ender_update:turqur_pillar",
+    "the_ender_update:polished_voidstone_pressure_plate",
+    "the_ender_update:polished_voidstone",
+    "the_ender_update:turqur_block",
+    "the_ender_update:polished_voidstone_bricks",
+    "the_ender_update:polished_voidstone_slab",
+    "the_ender_update:greenstone",
+    "the_ender_update:polished_voidstone_stairs",
+    "the_ender_update:polished_voidstone_brick_wall",
+    "the_ender_update:end_opal_ore",
+    "the_ender_update:wilds_grass_block",
+    "the_ender_update:turqur_stairs",
+    "the_ender_update:polished_voidstone_brick_stairs"
+  ]
+}

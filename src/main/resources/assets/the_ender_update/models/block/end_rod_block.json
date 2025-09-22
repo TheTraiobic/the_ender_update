@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/end_rod_block",
+    "up": "the_ender_update:block/end_rod_block",
+    "north": "the_ender_update:block/end_rod_block",
+    "east": "the_ender_update:block/end_rod_block",
+    "south": "the_ender_update:block/end_rod_block",
+    "west": "the_ender_update:block/end_rod_block",
+    "particle": "the_ender_update:block/end_rod_block"
+  },
+  "render_type": "solid"
+}

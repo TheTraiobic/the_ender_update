@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "the_ender_update:turqur_block"
+    }
+  },
+  "result": {
+    "item": "the_ender_update:turqur_slab",
+    "count": 4
+  }
+}

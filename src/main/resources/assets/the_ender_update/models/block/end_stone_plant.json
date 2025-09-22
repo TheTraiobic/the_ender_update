@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "the_ender_update:block/end_stone_plant_final",
+    "particle": "the_ender_update:block/end_stone_plant_final"
+  },
+  "render_type": "cutout"
+}

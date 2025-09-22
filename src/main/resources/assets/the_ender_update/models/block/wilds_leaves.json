@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/wilds_leaves_2",
+    "up": "the_ender_update:block/wilds_leaves_2",
+    "north": "the_ender_update:block/wilds_leaves_2",
+    "east": "the_ender_update:block/wilds_leaves_2",
+    "south": "the_ender_update:block/wilds_leaves_2",
+    "west": "the_ender_update:block/wilds_leaves_2",
+    "particle": "the_ender_update:block/wilds_leaves_2"
+  },
+  "render_type": "cutout"
+}

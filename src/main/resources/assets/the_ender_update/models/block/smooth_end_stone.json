@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/smooth_endstone",
+    "up": "the_ender_update:block/smooth_endstone",
+    "north": "the_ender_update:block/smooth_endstone",
+    "east": "the_ender_update:block/smooth_endstone",
+    "south": "the_ender_update:block/smooth_endstone",
+    "west": "the_ender_update:block/smooth_endstone",
+    "particle": "the_ender_update:block/smooth_endstone"
+  },
+  "render_type": "solid"
+}

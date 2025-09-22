@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "the_ender_update:puce_planks",
+    "the_ender_update:oak_wood_tiles",
+    "the_ender_update:puce_button",
+    "the_ender_update:puce_fence",
+    "the_ender_update:acacia_wood_tiles",
+    "the_ender_update:puce_stairs",
+    "the_ender_update:puce_pressure_plate",
+    "the_ender_update:birch_wood_tiles",
+    "the_ender_update:puce_fence_gate",
+    "the_ender_update:spruce_wood_tiles",
+    "the_ender_update:jungle_wood_tiles",
+    "the_ender_update:hilem_capsule",
+    "the_ender_update:puce_log",
+    "the_ender_update:puce_wood"
+  ]
+}

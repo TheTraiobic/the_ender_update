@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "the_ender_update:turqur_block"
+  },
+  "result": "the_ender_update:turqur_stairs"
+}

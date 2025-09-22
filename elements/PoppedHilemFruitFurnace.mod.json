@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      {
+        "value": "CUSTOM:HilemFruit"
+      }
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.1,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smeltingInputStack": {
+      "value": "CUSTOM:HilemFruit"
+    },
+    "smeltingReturnStack": {
+      "value": "CUSTOM:PoppedHilemFruit"
+    },
+    "name": "popped_hilem_fruit_furnace",
+    "namespace": "mod"
+  }
+}

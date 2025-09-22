@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_wall_side_tall",
+  "textures": {
+    "wall": "the_ender_update:block/polished_voidstone",
+    "particle": "the_ender_update:block/polished_voidstone"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "the_ender_update:smooth_end_stone_stairs",
+    "the_ender_update:polished_voidstone_stairs",
+    "the_ender_update:puce_stairs",
+    "the_ender_update:turqur_stairs",
+    "the_ender_update:polished_voidstone_brick_stairs"
+  ]
+}

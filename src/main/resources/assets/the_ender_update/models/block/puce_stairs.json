@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "the_ender_update:block/chorus_planks",
+    "bottom": "the_ender_update:block/chorus_planks",
+    "top": "the_ender_update:block/chorus_planks",
+    "side": "the_ender_update:block/chorus_planks"
+  },
+  "render_type": "solid"
+}

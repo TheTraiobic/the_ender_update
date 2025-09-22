@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "4": "hilem_flower_1"
+      },
+      "name": "default"
+    }
+  }
+}

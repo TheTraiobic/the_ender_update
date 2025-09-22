@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "the_ender_update:block/turqur_slab"
+    },
+    "type=top": {
+      "model": "the_ender_update:block/turqur_slab_top"
+    },
+    "type=double": {
+      "model": "the_ender_update:block/turqur_slab_full"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_fence_gate",
+  "textures": {
+    "particle": "the_ender_update:block/chorus_planks",
+    "texture": "the_ender_update:block/chorus_planks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "the_ender_update:block/polished_voidstone_slab"
+    },
+    "type=top": {
+      "model": "the_ender_update:block/polished_voidstone_slab_top"
+    },
+    "type=double": {
+      "model": "the_ender_update:block/polished_voidstone_slab_full"
+    }
+  }
+}

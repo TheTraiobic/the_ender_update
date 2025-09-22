@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/shulker_lantern",
+    "up": "the_ender_update:block/shulker_lantern",
+    "north": "the_ender_update:block/shulker_lantern",
+    "east": "the_ender_update:block/shulker_lantern",
+    "south": "the_ender_update:block/shulker_lantern",
+    "west": "the_ender_update:block/shulker_lantern",
+    "particle": "the_ender_update:block/shulker_lantern"
+  },
+  "render_type": "solid"
+}

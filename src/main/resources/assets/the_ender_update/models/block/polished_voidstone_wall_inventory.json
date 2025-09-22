@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "the_ender_update:block/polished_voidstone",
+    "particle": "the_ender_update:block/polished_voidstone"
+  },
+  "render_type": "solid"
+}

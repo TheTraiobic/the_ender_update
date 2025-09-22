@@ -1,0 +1,9 @@
+{
+  "parent": "the_ender_update:custom/hilem_fruit",
+  "textures": {
+    "all": "the_ender_update:block/hilem_fruit_1",
+    "particle": "the_ender_update:block/hilem_fruit_1",
+    "6": "the_ender_update:block/hilem_fruit_1"
+  },
+  "render_type": "solid"
+}

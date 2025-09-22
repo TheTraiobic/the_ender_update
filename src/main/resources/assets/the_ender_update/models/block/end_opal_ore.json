@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/end_opal_ore",
+    "up": "the_ender_update:block/end_opal_ore",
+    "north": "the_ender_update:block/end_opal_ore",
+    "east": "the_ender_update:block/end_opal_ore",
+    "south": "the_ender_update:block/end_opal_ore",
+    "west": "the_ender_update:block/end_opal_ore",
+    "particle": "the_ender_update:block/end_opal_ore"
+  },
+  "render_type": "solid"
+}

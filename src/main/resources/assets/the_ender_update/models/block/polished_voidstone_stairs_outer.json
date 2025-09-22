@@ -1,0 +1,10 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "particle": "the_ender_update:block/polished_voidstone",
+    "bottom": "the_ender_update:block/polished_voidstone",
+    "top": "the_ender_update:block/polished_voidstone",
+    "side": "the_ender_update:block/polished_voidstone"
+  },
+  "render_type": "solid"
+}

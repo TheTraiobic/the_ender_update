@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "the_ender_update:block/umbrastone_bricks",
+    "up": "the_ender_update:block/umbrastone_bricks",
+    "north": "the_ender_update:block/umbrastone_bricks",
+    "east": "the_ender_update:block/umbrastone_bricks",
+    "south": "the_ender_update:block/umbrastone_bricks",
+    "west": "the_ender_update:block/umbrastone_bricks",
+    "particle": "the_ender_update:block/umbrastone_bricks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "the_ender_update:blocks/hilem_capsule",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "the_ender_update:hilem_fruit",
+          "functions": [
+            {
+              "count": 5,
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
